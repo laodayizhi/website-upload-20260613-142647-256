@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>搜索影片 - 国产免费视频网站</title>
+  <meta name="description" content="国产免费视频网站站内搜索页，可按片名、类型、地区、年份、标签查找高清影视内容。">
+  <meta name="keywords" content="国产免费视频,免费在线观看,国产电影,国产电视剧,免费影院,高清视频,在线播放,免费视频网站,国产综艺,国产动漫,免费观影,影片搜索,站内搜索">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="国产免费视频">
+      <span class="brand-mark">播</span>
+      <span class="brand-text">国产免费视频</span>
+    </a>
+    <nav class="desktop-nav" aria-label="主导航">
+      <a class="nav-link" href="index.html">首页</a>
+      <a class="nav-link" href="categories.html">分类</a>
+      <a class="nav-link" href="ranking.html">热播榜</a>
+      <a class="nav-link is-active" href="search.html">搜索</a>
+    </nav>
+    <form class="header-search" action="search.html" method="get">
+      <input type="search" name="q" placeholder="搜索电影、剧集、标签" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="menu-toggle" type="button" aria-label="展开菜单" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" aria-label="移动端导航">
+    <a href="index.html">首页</a>
+    <a href="categories.html">分类</a>
+    <a href="ranking.html">热播榜</a>
+    <a href="search.html">搜索</a>
+    <form action="search.html" method="get">
+      <input type="search" name="q" placeholder="搜索片名或类型" autocomplete="off">
+    </form>
+  </nav>
+</header>
+<main class="page-wrap">
+  <section class="page-hero search-hero">
+    <span>站内搜索</span>
+    <h1>搜索影片</h1>
+    <p>输入片名、类型、地区、年份或标签，快速查找对应影片详情页。</p>
+    <form class="search-page-form" action="search.html" method="get">
+      <input id="searchInput" type="search" name="q" placeholder="搜索电影、剧集、综艺、动漫" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </section>
+  <section class="content-section no-top-pad">
+    <div id="searchSummary" class="search-summary">热门内容推荐</div>
+    <div id="searchResults" class="movie-grid search-results"></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <a class="footer-brand" href="index.html">国产免费视频</a>
+      <p>高清电影、电视剧、综艺、动漫多类型内容聚合，轻松发现适合自己的观影选择。</p>
+    </div>
+    <div>
+      <h3>频道入口</h3>
+      <div class="footer-links">
+        <a href="category-hot.html">热播精选</a>
+        <a href="category-action.html">动作影院</a>
+        <a href="category-drama.html">剧情长廊</a>
+        <a href="category-romance.html">爱情剧场</a>
+        <a href="category-comedy.html">喜剧时光</a>
+        <a href="category-suspense.html">悬疑犯罪</a>
+      </div>
+    </div>
+    <div>
+      <h3>快捷浏览</h3>
+      <div class="footer-links">
+        <a href="index.html#featured">热门推荐</a>
+        <a href="index.html#latest">最新内容</a>
+        <a href="ranking.html">热播榜单</a>
+        <a href="search.html">站内搜索</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 国产免费视频 · 高清在线观看</div>
+</footer>
+<script src="assets/app.js"></script>
+<script src="assets/site-data.js"></script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
